@@ -1,0 +1,6 @@
+{
+  "name": "AI Voice Co-Pilot for Inside Sales",
+  "description": "AI Co-Pilot for inside sales agents selling Pay-in-3 zero-cost EMI product with real-time intent analysis, RAG product knowledge, self-check guardrails, and CRM management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
